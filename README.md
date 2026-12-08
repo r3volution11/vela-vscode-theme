@@ -1,0 +1,32 @@
+# Vela Theme
+
+The color themes of [Vela IRC](https://velairc.app), for Visual Studio Code: night blues with a bright cyan accent, light partners for the day, and two high-contrast themes.
+
+## The Themes
+
+- **Vela Night**: night-blue surfaces and a bright cyan accent. Vela's own, and its default dark theme.
+- **Vela Midnight**: deep blue-black surfaces, a cyan accent and a green cursor.
+- **Vela Twilight**: dusky blue surfaces, a cyan accent, and lavender for highlights and the cursor.
+- **Vela Day**: clear blue-white surfaces and a deep cyan accent. Vela Night's partner for the day.
+- **Vela Noon**: crisp white surfaces, blue-black text and a green cursor. Vela Midnight's partner.
+- **Vela Dawn**: soft lavender-tinted light, with lavender for the cursor. Vela Twilight's partner.
+- **Vela Night High Contrast**: near-black surfaces, bright text, a vivid cyan accent and borders on everything.
+- **Vela Day High Contrast**: white surfaces, near-black text, a deep cyan accent and borders on everything.
+
+## Choosing a Theme
+
+Open the Command Palette (⇧⌘P on a Mac, Ctrl+Shift+P elsewhere), run **Preferences: Color Theme**, and pick a Vela theme. ⌘K ⌘T (Ctrl+K Ctrl+T) opens the same list.
+
+## Colors and Contrast
+
+Syntax colors follow Palenight's roles: purple keywords, blue functions, green strings, orange numbers, yellow types, red tags and errors, and cyan operators. Each theme takes them from its own nick colors, and the terminal takes its 16 colors from the theme's IRC colors.
+
+Editor text has at least 7:1 contrast. Syntax colors, comments and interface text have at least 4.5:1. In the high-contrast themes, everything has at least 7:1.
+
+## Building
+
+The themes are generated from Vela's own theme files. `npm run build` regenerates them (set `VELA_THEMES_DIR` to Vela's `BuiltInThemes` folder), and `npm run check` validates every color and checks its contrast.
+
+## License
+
+[MIT](LICENSE)

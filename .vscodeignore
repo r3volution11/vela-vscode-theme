@@ -1,0 +1,7 @@
+scripts/**
+.vscode/**
+.github/**
+.gitignore
+*.vsix
+node_modules/**
+**/.DS_Store

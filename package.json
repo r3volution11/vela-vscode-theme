@@ -1,0 +1,92 @@
+{
+  "name": "vela-theme",
+  "displayName": "Vela Theme",
+  "description": "The color themes of Vela IRC: Night, Midnight and Twilight, their light partners Day, Noon and Dawn, and two high-contrast themes.",
+  "version": "1.0.0",
+  "publisher": "r3volution11",
+  "author": {
+    "name": "Douglas Hardester"
+  },
+  "license": "MIT",
+  "homepage": "https://velairc.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/r3volution11/vela-vscode-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/r3volution11/vela-vscode-theme/issues"
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#28313F",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "dark theme",
+    "light theme",
+    "high contrast",
+    "accessible",
+    "palenight",
+    "blue",
+    "cyan",
+    "vela",
+    "irc"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/contrast.mjs",
+    "package": "npx --yes @vscode/vsce package"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Vela Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-night-color-theme.json"
+      },
+      {
+        "label": "Vela Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-midnight-color-theme.json"
+      },
+      {
+        "label": "Vela Twilight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-twilight-color-theme.json"
+      },
+      {
+        "label": "Vela Day",
+        "uiTheme": "vs",
+        "path": "./themes/vela-day-color-theme.json"
+      },
+      {
+        "label": "Vela Noon",
+        "uiTheme": "vs",
+        "path": "./themes/vela-noon-color-theme.json"
+      },
+      {
+        "label": "Vela Dawn",
+        "uiTheme": "vs",
+        "path": "./themes/vela-dawn-color-theme.json"
+      },
+      {
+        "label": "Vela Night High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/vela-night-high-contrast-color-theme.json"
+      },
+      {
+        "label": "Vela Day High Contrast",
+        "uiTheme": "hc-light",
+        "path": "./themes/vela-day-high-contrast-color-theme.json"
+      }
+    ]
+  }
+}
