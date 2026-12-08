@@ -25,8 +25,12 @@ Editor text has at least 7:1 contrast. Syntax colors, comments and interface tex
 
 ## Building
 
-The themes are generated from Vela's own theme files. `npm run build` regenerates them (set `VELA_THEMES_DIR` to Vela's `BuiltInThemes` folder), and `npm run check` validates every color and checks its contrast.
+The themes are generated from Vela's own theme files. `npm run build` regenerates them from a checkout of [Vela IRC](https://github.com/r3volution11/Vela-IRC) in a folder named `Vela IRC` beside this one, or from the folder `VELA_THEMES_DIR` names, and `npm run check` validates every color and checks its contrast.
 
 ## License
 
 [MIT](LICENSE)
+
+---
+
+<sub>Vela Theme was made with the help of AI. Its source is open, so anyone can see exactly how the colors are made.</sub>

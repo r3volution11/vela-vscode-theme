@@ -18,7 +18,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const VELA_DIR =
   process.env.VELA_THEMES_DIR ||
-  '/Users/r3volution11/Projects/Vela IRC/Packages/VelaKit/Sources/VelaTheme/BuiltInThemes';
+  // A checkout of Vela IRC beside this one.
+  path.join(ROOT, '..', 'Vela IRC', 'Packages', 'VelaKit', 'Sources', 'VelaTheme', 'BuiltInThemes');
 const OUT_DIR = path.join(ROOT, 'themes');
 
 // ---------------------------------------------------------------------------
