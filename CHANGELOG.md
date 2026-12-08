@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Credits Mattia Astorino's Material Theme, where Vela's colors began; it lives on as Vira Theme.
+
 ## 1.0.0
 
 - Eight themes from Vela IRC: Vela Night, Vela Midnight and Vela Twilight; their light partners Vela Day, Vela Noon and Vela Dawn; and Vela Night High Contrast and Vela Day High Contrast.

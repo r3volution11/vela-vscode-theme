@@ -23,6 +23,10 @@ Syntax colors follow Palenight's roles: purple keywords, blue functions, green s
 
 Editor text has at least 7:1 contrast. Syntax colors, comments and interface text have at least 4.5:1. In the high-contrast themes, everything has at least 7:1.
 
+## Credits
+
+Vela's colors began with the [Material Theme](https://www.vira.build) by [Mattia Astorino](https://github.com/equinusocio), Palenight above all: Vela Night is Palenight's depth turned toward blue, and its syntax colors follow Palenight's roles. Thank you, Mattia. Material Theme lives on as [Vira Theme](https://www.vira.build). Vela Theme isn't affiliated with or endorsed by Material Theme or Vira Software, and contains none of their files.
+
 ## Building
 
 The themes are generated from Vela's own theme files. `npm run build` regenerates them from a checkout of [Vela IRC](https://github.com/r3volution11/Vela-IRC) in a folder named `Vela IRC` beside this one, or from the folder `VELA_THEMES_DIR` names, and `npm run check` validates every color and checks its contrast.

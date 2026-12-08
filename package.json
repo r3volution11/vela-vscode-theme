@@ -2,7 +2,7 @@
   "name": "vela-theme",
   "displayName": "Vela Theme",
   "description": "The color themes of Vela IRC: Night, Midnight and Twilight, their light partners Day, Noon and Dawn, and two high-contrast themes.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "dougchardester",
   "author": {
     "name": "Doug C. Hardester"
