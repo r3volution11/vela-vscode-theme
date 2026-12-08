@@ -10,7 +10,15 @@ name: Publish
 on:
   push:
     tags: ['v*']
+  # Run by hand to publish to one registry only: 1.0.0 went to the
+  # Marketplace by upload, so its first Open VSX copy is published alone.
   workflow_dispatch:
+    inputs:
+      registries:
+        description: 'Where to publish'
+        type: choice
+        options: [both, marketplace, open-vsx]
+        default: both
 
 permissions:
   contents: read
@@ -29,8 +37,10 @@ jobs:
       - name: Package
         run: npx --yes @vscode/vsce package --out vela-theme.vsix
       - name: Publish to the Visual Studio Marketplace
+        if: ${{ github.event_name == 'push' || inputs.registries != 'open-vsx' }}
         run: npx --yes @vscode/vsce publish --oidc --packagePath vela-theme.vsix
       - name: Publish to Open VSX
+        if: ${{ github.event_name == 'push' || inputs.registries != 'marketplace' }}
         env:
           OVSX_PAT: ${{ secrets.OVSX_PAT }}
         run: |
