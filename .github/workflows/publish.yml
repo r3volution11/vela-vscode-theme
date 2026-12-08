@@ -1,0 +1,39 @@
+name: Publish
+
+# Publishes Vela Theme when a version tag (v1.0.1, …) is pushed: to the
+# Visual Studio Marketplace through Trusted Publishing (no token; the
+# publisher velairc trusts this workflow in this repository), and to Open
+# VSX with the OVSX_PAT repository secret. The themes are already built
+# and committed (npm run build reads Vela's theme files from a checkout of
+# Vela IRC, which this runner doesn't have).
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write   # the OIDC token Trusted Publishing exchanges
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the themes' contrast
+        run: node scripts/contrast.mjs
+      - name: Package
+        run: npx --yes @vscode/vsce package --out vela-theme.vsix
+      - name: Publish to the Visual Studio Marketplace
+        run: npx --yes @vscode/vsce publish --oidc --packagePath vela-theme.vsix
+      - name: Publish to Open VSX
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: |
+          # The namespace exists after the first run; creating it again is harmless.
+          npx --yes ovsx create-namespace velairc -p "$OVSX_PAT" || true
+          npx --yes ovsx publish vela-theme.vsix -p "$OVSX_PAT"
