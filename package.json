@@ -3,9 +3,9 @@
   "displayName": "Vela Theme",
   "description": "The color themes of Vela IRC: Night, Midnight and Twilight, their light partners Day, Noon and Dawn, and two high-contrast themes.",
   "version": "1.0.0",
-  "publisher": "velairc",
+  "publisher": "dougchardester",
   "author": {
-    "name": "Douglas Hardester"
+    "name": "Doug C. Hardester"
   },
   "license": "MIT",
   "homepage": "https://velairc.app",
