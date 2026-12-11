@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- Vela Night's surfaces turn a little back toward violet (hue 226°, from 218°), as in Vela IRC 2.0; Vela Night High Contrast follows.
+- Vela Midnight is now Vela Night made deeper: 70% of its lightness, a little more saturated.
+- Every color still meets the contrast targets.
+
 ## 1.0.1
 
 - Credits Mattia Astorino's Material Theme, where Vela's colors began; it lives on as Vira Theme.
