@@ -29,7 +29,7 @@ Vela's colors began with the [Material Theme](https://www.vira.build) by [Mattia
 
 ## Building
 
-The themes are generated from Vela's own theme files. `npm run build` regenerates them from a checkout of [Vela IRC](https://github.com/r3volution11/Vela-IRC) in a folder named `Vela IRC` beside this one, or from the folder `VELA_THEMES_DIR` names, and `npm run check` validates every color and checks its contrast.
+The themes are generated from Vela's own theme files. `npm run build` regenerates them from a checkout of [Vela IRC](https://github.com/r3volution11/Vela-IRC) in a folder named `Vela IRC` beside this one, or from the folder `VELA_THEMES_DIR` names, and `npm run check` validates every color and checks its contrast. [AGENTS.md](AGENTS.md) lists the rules for changes, for people and coding agents alike.
 
 ## License
 
