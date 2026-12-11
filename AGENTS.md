@@ -63,7 +63,7 @@ A change is done when all of these hold. Say in the commit or pull request what 
 - **Commit subjects** say what changed, for a person reading the log. A release's commit leads with its version: "1.1.0: Vela Night at 226°, a deeper Vela Midnight".
 - **No tool credits** in commits or pull requests: no co-author trailers for AI tools, no "generated with" lines. The README says once that Vela Theme was made with the help of AI.
 - **Coding agents:**
-  - Never force-push, push to `main`, or push tags: a `v*` tag publishes.
+  - Never force-push. Push to `main` only when the maintainer asks, and never push tags unasked: a `v*` tag publishes.
   - The only workflow is Publish, so pushing a branch runs no CI. Run `npm run check` before pushing, and if a push does start a run, check it with `gh run list` and fix or explain a failure.
 
 ## Maintainer Only
